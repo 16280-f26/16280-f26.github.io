@@ -75,7 +75,7 @@ We try to weigh assignments proportionally to their anticipated difficulty and t
 | 6  | 3%     |
 | 7  | 4%     |
 | 8  | 5%     |
-| 9  | 4%     |
+| 9  | 5%     |
 | 10 | 5%     |
 | 11 | 15%    |
 
